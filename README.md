@@ -1,4 +1,4 @@
-<h2 data-importer="text" align="center">Hi 👋! My name is Moaz Ayman, and I'm a passionate Full Stack Developer from Egypt</h2>
+<h2 data-importer="text" align="center">A passionate full stack developer from Egypt</h2>
 
 ###
 
